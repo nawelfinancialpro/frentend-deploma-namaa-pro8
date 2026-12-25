@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> form with html</title>
+
+
+</head>
+<body>
+    
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Form Inputs</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f8;
+      color: #333;
+      padding: 20px;
+      max-width: 700px;
+      margin: auto;
+    }
+    h1 { margin-bottom: 5px; }
+    .subtitle { color: #666; margin-top: 0; margin-bottom: 20px; font-size: 14px; }
+    
+    /* تصميم البطاقات البيضاء */
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+      margin-bottom: 20px;
+      border: 1px solid #e1e4e8;
+    }
+    .card h3 { margin-top: 0; margin-bottom: 15px; font-size: 16px; }
+    
+    /* ترتيب الحقول في عمودين */
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+    }
+    label { display: block; font-size: 13px; font-weight: bold; margin-bottom: 5px; }
+    input[type="text"], input[type="email"], input[type="password"],
+    input[type="number"], input[type="date"], input[type="datetime-local"],
+    input[type="file"], input[type="color"], input[type="search"] {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      box-sizing: border-box;
+    }
+    input[type="color"] { height: 38px; padding: 2px; }
+    .checkbox-group { margin-top: 15px; display: flex; align-items: center; gap: 8px; }
+    .checkbox-group label { margin: 0; }
+    .center-card { text-align: center; }
+    .footer { text-align: center; font-size: 12px; color: #777; }
+  </style>
+</head>
+<body>
+
+  <h1>HTML Form Inputs</h1>
+  <p class="subtitle">Explore different types of inputs in HTML forms.</p>
+
+  <form>
+    <!-- البطاقة الأولى -->
+    <div class="card">
+      <h3>Personal Information</h3>
+      <div class="grid">
+        <div>
+          <label for="name">Name</label>
+          <input type="text" id="name" placeholder="Enter your name" autofocus>
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="Enter your email">
+        </div>
+        <div>
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Enter your password">
+        </div>
+        <div>
+          <label for="number">Number</label>
+          <input type="number" id="number" placeholder="Enter a number">
+        </div>
+      </div>
+      <div class="checkbox-group">
+        <input type="checkbox" id="male">
+        <label for="male">Male</label>
+      </div>
+    </div>
+
+    <!-- البطاقة الثانية -->
+    <div class="card">
+      <h3>Date, Time & File</h3>
+      <div class="grid">
+        <div>
+          <label for="dob">Date of birth</label>
+          <input type="date" id="dob">
+        </div>
+        <div>
+          <label for="dt">Date and time</label>
+          <input type="datetime-local" id="dt">
+        </div>
+        <div>
+          <label for="file">Choose a file</label>
+          <input type="file" id="file">
+        </div>
+        <div>
+          <label for="color">Choose a color</label>
+          <input type="color" id="color" value="#4f46e5">
+        </div>
+      </div>
+    </div>
+
+    <!-- البطاقة الثالثة -->
+    <div class="card">
+      <h3>Range & Search</h3>
+      <div class="grid">
+        <div>
+          <label for="range">Choose a value</label>
+          <input type="range" id="range" style="width: 100%;">
+        </div>
+        <div>
+          <label for="search">Search</label>
+          <input type="search" id="search" placeholder="Search for anything">
+        </div>
+      </div>
+    </div>
+
+    <!-- البطاقة الرابعة -->
+    <div class="card center-card">
+      <h3>Image Input</h3>
+      <p class="subtitle">Click the image to try the image button.</p>
+      <input type="image" src="https://placeholder.com" alt="Submit" style="border-radius: 50%;">
+    </div>
+  </form>
+
+  <p class="footer">Practice makes progress ✨</p>
+
+</body>
+</html>
+    
+</body>
+</html>
